@@ -1,0 +1,52 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>雨夜街区 · 启动帮助</title><style>body{background:#101827;color:#d9e4ec;font:16px/1.8 system-ui;max-width:850px;padding:32px;margin:auto}a{color:#eab4e2}pre{white-space:pre-wrap;font:inherit}</style><a href="./hi3d-rain-night.html">返回游戏</a><pre>VELORA · 雨夜街区 / Windows x64 便携版
+
+开始游玩
+1. 把整个 ZIP 复制到另一台 Windows 10/11 64 位电脑。
+2. 右键 ZIP → 全部解压。不要在压缩软件内直接运行，不要只复制 HTML。
+3. 双击 hi3d-start.cmd。启动窗口会显示本地游戏地址，并尝试打开 Chrome/Edge。
+4. 如未自动打开，把窗口中的 http://127.0.0.1:端口/ 地址复制到最新版 Chrome 或 Edge。
+5. 游玩时保留启动窗口；结束后先关游戏标签页，再在启动窗口按 Ctrl+C 关闭本地服务。
+
+不需要安装 Node、npm、Python 或 Hi3D；运行资源均在本包内，游戏无需互联网。
+本包只包含当前 VELORA 雨夜街区，没有打入原版对照和历史海滨。
+请保留 runtime、game、licenses 与启动文件的相对位置。可以改外层文件夹名称、换盘符。
+该运行时为 Windows x64；本包不是 macOS、Linux、ARM 原生版或手机安装包。
+
+操作
+WASD：步行 / 驾驶。步行时按住 Shift：跑步。鼠标拖动：观察。
+靠近车辆按 E：上车并自动启动。停车后按 E：安全下车。
+驾驶 W：加速，S：制动，停稳后继续 S：倒车，A/D：转向。
+向前行驶时 W+Shift：氮气推进；松开或制动立即停喷，静止不喷火。
+L：开关车前灯。H：喇叭。M：静音 / 开启声音。Esc：暂停、声音开关和回酒店重置。
+进入场景不会自动播放音效；上车或显式开声音后才激活。切到后台自动挂起。
+
+玩法
+点击左上角任务卡接取送车委托，沿圆形小地图的黄色路线前往目的地。
+将整辆车摆正停稳在黄色框内，点击“下车并完成交车”；也可以先按 E 下车，再点击“完成交车”。
+把车驶入地图标记的 VELORA 车漆工坊，摆正并停稳，自动打开改色面板。
+在面板预览颜色/金属度/清漆等，确认保留，取消还原；E 可以取消并下车。
+在车漆工位内可按 F 重新打开面板。改色预设保存在当前浏览器本地；换电脑不自动同步。
+
+电脑要求与排查
+需要支持 WebGPU 的显卡、较新驱动和最新版 Chrome/Edge；浏览器设置中开启“使用图形加速”。
+初次进入需要准备模型、着色器、雨景和反射，请等待；性能取决于显卡与窗口分辨率。
+集成显卡可能较慢，可缩小浏览器窗口。标准画质和原有自适应分辨率保持不变。
+如果提示不支持 WebGPU，更新浏览器/驱动并使用独立显卡；本版没有 WebGL 替代渲染。
+若浏览器打开空白或加载失败，请确认已完整解压；保留启动窗口并查看错误提示。
+默认只监听本机 127.0.0.1，端口占用时自动换空闲端口，不要求开放局域网防火墙。
+启动后若地址变化，使用启动窗口本次显示的地址；不要继续用原工程的 5175 地址。
+
+内容与许可
+原技术项目：https://github.com/ektogamat/threejs-conference
+保留 Anderson Mancini、Sunag 的 MIT 代码许可，以及 Three.js / three-mesh-bvh 许可。
+角色动作：Quaternius Universal Animation Library Standard，CC0，全文随包。
+车辆与人物外观来自已有 Hi3D 生成资产；其公开发布、商用和再分发权须按服务条款核实。
+湿地纹理、天空噪声、水花与 HVAC 来源于参考项目素材；美术不因代码 MIT 自动获授权。
+本包用于你本人换电脑本地游玩，没有公开部署，也不表示已获得第三方美术的公开再分发权。
+详见 licenses、hi3d-asset-notices.txt 和 runtime/hi3d-node-license.txt。
+
+已知范围
+保留现有角色动作、粉紫车辆、街区与玩法，不是完整开放世界游戏。
+人物局部动画仍可能有细小拉伸，车辆重建曲面仍有几何噪声；此次打包没有重做模型。
+该包已在当前电脑从独立目录运行检查；另一台电脑的驱动兼容和帧率仍需实际运行确认。
+</pre></html>

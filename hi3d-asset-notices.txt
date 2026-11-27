@@ -1,0 +1,8 @@
+﻿代码：threejs-conference（Anderson Mancini / Sunag），Three.js，three-mesh-bvh，MIT 全文见 licenses。
+运行时：Node.js v24.16.0，Windows x64；Node 及其内含第三方组件许可见 runtime/hi3d-node-license.txt。
+角色动作：Quaternius Universal Animation Library Standard，CC0，见 licenses/hi3d-motion-CC0.txt。
+车辆/人物外观：已有 Hi3D 资产，生成服务使用条款仍适用。
+场景建筑、程序化立面与灯牌、棕榈纹理、街道逻辑：当前项目资产。
+湿地 PBR、天空噪声、水花与 HVAC：参考项目素材，独立美术许可未核实，不推定 MIT。
+未包含原项目广告视频、音乐、整座 cyberpunk 场景或历史 coast 分支资产。
+本次仅为本人跨电脑本地使用打包，未向公共网站部署。
