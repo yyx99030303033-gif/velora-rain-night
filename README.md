@@ -4,7 +4,7 @@
 
 > 原作与技术参考：[Threejs-Punk](https://github.com/ektogamat/threejs-conference)（Anderson Mancini / Sunag），代码 MIT。
 
-![preview](source/public/preview.jpg)
+![preview](velora-preview.png)
 
 ## 快速开始
 
