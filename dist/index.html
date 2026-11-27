@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#28233d" />
+    <meta name="description" content="粉紫超跑、雨夜霓虹街区、车库换漆与氮气驾驶 WebGPU Demo。" />
+    <meta name="author" content="Based on Threejs-Punk by Anderson Mancini and Sunag" />
+    <link rel="icon" href="data:," />
+    <title>VELORA · 粉紫超跑雨夜街区</title>
+    <script>
+      (function () {
+        var p = location.pathname;
+        if (p.endsWith("/")) return;
+        var last = p.slice(p.lastIndexOf("/") + 1);
+        var dir = last.indexOf(".") === -1 ? p + "/" : p.slice(0, p.lastIndexOf("/") + 1);
+        var base = document.createElement("base");
+        base.href = dir;
+        document.head.insertBefore(base, document.head.firstChild);
+      })();
+    </script>
+    <style>
+      html,body{margin:0;height:100%;background:#0a1320;overflow:hidden}
+      #boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 44%,#1a2b44,#060b14 72%);color:#fcf0df;font-family:Arial,"Microsoft YaHei",sans-serif}
+      #boot b{font-weight:300;letter-spacing:15px;font-size:25px;color:#ecd9e8;text-indent:15px}
+      #boot small{margin-top:13px;font-size:9px;letter-spacing:4px;color:#8fa9bb}
+      #boot i{display:block;margin-top:28px;width:230px;height:2px;background:#ffffff18;overflow:hidden}
+      #boot i:after{content:"";display:block;width:42%;height:100%;background:linear-gradient(90deg,transparent,#8fe9ff,#ff8ad6,transparent);animation:boot-sweep 1.15s linear infinite}
+      @keyframes boot-sweep{from{transform:translateX(-130%)}to{transform:translateX(330%)}}
+    </style>
+    <script type="module" crossorigin src="./assets/index-DcWyWC8h.js"></script>
+  </head>
+  <body>
+    <div id="boot"><b>VELORA</b><small>AFTERGLOW / MOTOR ATELIER</small><i></i></div>
+  </body>
+</html>

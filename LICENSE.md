@@ -1,28 +1,13 @@
-# 著作权与许可
+# 版权与许可（分层）
 
-## 著作权
+本项目「VELORA · 雨夜粉紫超跑」包含不同来源的内容，版权分层如下：
 
-© 2026 **Raya**
+## 代码（MIT）
 
-本作品「VELORA · 雨夜街区」中的代码、场景、模型与美术资产，著作权归 **Raya** 所有，保留所有权利。
+- 基础代码基于 [Threejs-Punk / threejs-conference](https://github.com/ektogamat/threejs-conference)，作者 **Anderson Mancini** 与 **Sunag**，MIT 许可，完整文本见 `source/LICENSE`。
+- 本人新增的玩法代码（`source/src/miami/`、`source/src/audio/` 等）© 2026 **Raya**，同样以 MIT 授权，与原代码保持一致。
 
-## 许可
+## 资产（分层）
 
-采用 [Creative Commons 署名-非商业性使用 4.0 国际许可（CC BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/legalcode)：
-
-- ✅ **可以**：分享、复制、传播，以及基于本作品进行改编
-- ⚠️ **要求**：署名（保留 Raya 与来源链接），并说明是否作出修改
-- ❌ **禁止**：商业性使用
-
-完整许可文本见：https://creativecommons.org/licenses/by-nc/4.0/legalcode
-
-## 第三方依赖
-
-以下第三方内容不适用上述 CC BY-NC 声明，遵循各自许可：
-
-- 原技术项目 [threejs-conference](https://github.com/ektogamat/threejs-conference)（Anderson Mancini / Sunag）—— MIT
-- [Three.js](https://threejs.org) —— MIT
-- [three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh) —— MIT
-- Quaternius Universal Animation Library Standard —— CC0
-
-详见 `licenses/` 目录与 `hi3d-asset-notices.txt`。
+- **Hi3D 生成的车辆 / 人物模型**（`source/public/models/pink-hypercar/`、`source/public/models/character/`）：© 2026 **Raya**，**禁止商业使用**。源图为本人提供，模型归本人所有。
+- **`public/` 内其他素材**（贴图、HDR、音频、视频、城市模型等）：来自原仓库与第三方素材库，各自保留原作者权利，详见 `source/ASSET_SOURCES.md`。这些素材**不因本仓库代码以 MIT 授权而自动获得再分发权**。

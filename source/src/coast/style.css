@@ -1,0 +1,243 @@
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #24243f;
+  font-family: Inter, "Microsoft YaHei", sans-serif;
+  color: #faf2ff;
+}
+canvas {
+  display: block;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
+#coast-ui {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+}
+header {
+  position: absolute;
+  top: 32px;
+  left: 36px;
+  right: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-shadow: 0 2px 20px #212132;
+}
+.brand {
+  font-size: 26px;
+  letter-spacing: 5px;
+  font-weight: 300;
+}
+.brand i {
+  font-weight: 700;
+  font-style: normal;
+}
+.edition {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #ecd3ec;
+}
+button {
+  pointer-events: auto;
+  border: 1px solid #eac3ea66;
+  color: #fff;
+  background: #29253cbb;
+  backdrop-filter: blur(18px);
+  padding: 12px 22px;
+  border-radius: 7px;
+  font-size: 15px;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+button:hover {
+  background: #a15c9bcc;
+  transform: translateY(-1px);
+}
+button:focus-visible {
+  outline: 2px solid #baf4ff;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+kbd {
+  font: 12px sans-serif;
+  border: 1px solid #fff5;
+  padding: 3px 6px;
+  margin-left: 18px;
+  border-radius: 3px;
+}
+#near {
+  position: absolute;
+  bottom: 21%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+#near small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  text-shadow: 0 1px 6px #000;
+}
+#drive {
+  padding: 14px 32px;
+  background: linear-gradient(120deg, #bb7fb6dd, #725b99dd);
+  box-shadow: 0 0 32px #e880e133;
+}
+aside {
+  position: absolute;
+  bottom: 70px;
+  right: 36px;
+  min-width: 290px;
+  padding: 20px 24px;
+  background: linear-gradient(140deg, #202032d9, #383048ba);
+  border: 1px solid #d8b9e136;
+  border-radius: 14px;
+  backdrop-filter: blur(16px);
+}
+.speed {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+}
+.speed strong {
+  font-size: 46px;
+  font-weight: 300;
+  line-height: 1;
+}
+.speed span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #dac2dc;
+}
+.speed em {
+  margin-left: auto;
+  font-size: 11px;
+  color: #e0b4de;
+  font-style: normal;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 20px;
+}
+.actions button {
+  font-size: 13px;
+  padding: 10px 14px;
+}
+#start {
+  background: #93618c;
+}
+aside p {
+  font-size: 12px;
+  color: #c5b9d0;
+  line-height: 1.9;
+  margin-bottom: 0;
+}
+footer {
+  position: absolute;
+  bottom: 24px;
+  left: 36px;
+  right: 36px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #f0e5f4cc;
+  text-shadow: 0 1px 8px #000;
+}
+footer small {
+  font-size: 10px;
+  color: #d9c6de99;
+}
+#notice {
+  position: absolute;
+  top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 20px;
+  font-size: 14px;
+  text-shadow: 0 1px 5px #000;
+}
+#notice:empty {
+  display: none;
+}
+#loading {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #24243f;
+  pointer-events: auto;
+}
+#loading span {
+  font-size: 32px;
+  letter-spacing: 8px;
+}
+#loading p {
+  font-size: 14px;
+  color: #bca7c9;
+}
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 650px) {
+  header {
+    top: 24px;
+    left: 20px;
+    right: 20px;
+  }
+  .brand {
+    font-size: 18px;
+  }
+  .edition {
+    display: none;
+  }
+  footer {
+    left: 20px;
+    right: 20px;
+    bottom: 16px;
+    font-size: 10px;
+  }
+  footer small {
+    display: none;
+  }
+  aside {
+    right: 16px;
+    bottom: 54px;
+    min-width: 260px;
+    padding: 16px;
+  }
+  #near {
+    bottom: 22%;
+  }
+}
+@media (max-width: 900px) {
+  aside { top: 90px; bottom: auto; right: 18px; min-width: 240px; width: 240px; padding: 15px; }
+  .speed strong { font-size: 34px; }
+  .actions { gap: 6px; margin-top: 12px; }
+  .actions button { padding: 9px 10px; }
+  aside p { font-size: 11px; margin-top: 10px; }
+}
+@media (max-height: 500px) {
+  header { top: 15px; }
+  aside { top: 65px; right: 15px; padding: 12px; }
+  footer { bottom: 12px; }
+}

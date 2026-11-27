@@ -1,11 +1,6 @@
-# 运行时二进制（便携版 Node，不纳入版本控制）
-runtime/
-
-# 依赖与构建产物
 node_modules/
-dist/
-
-# 系统文件
+.env
+.env.*
 .DS_Store
 Thumbs.db
 desktop.ini
